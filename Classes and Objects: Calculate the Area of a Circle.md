@@ -31,3 +31,4 @@ print("Area of the circle:", result)
 <img width="380" height="63" alt="image" src="https://github.com/user-attachments/assets/125a1107-2a07-4542-bbc8-3773b0b2b2d1" />
 
 ## Result
+program has been executed successfully
